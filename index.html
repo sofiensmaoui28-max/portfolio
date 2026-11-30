@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sofien Smaoui – Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="glow" aria-hidden="true"></div>
+<nav>
+  <b>SS</b>
+  <ul><li><a href="#apropos">À propos</a></li><li><a href="#parcours">Parcours</a></li><li><a href="#competences">Compétences</a></li><li><a href="#projet">Projet</a></li><li><a href="#contact">Contact</a></li></ul>
+  <button class="theme" id="theme" aria-label="Changer de thème">◐</button>
+</nav>
+<main>
+<section class="hero" id="top">
+  <figure class="photo"><img alt="Portrait de Sofien Smaoui" width="420" height="420" src="photo.jpg"></figure>
+  <p class="hello">Bonjour, je suis</p>
+  <h1 id="name" aria-label="Sofien Smaoui"></h1>
+  <p class="role"><span id="typed"></span><i aria-hidden="true"></i></p>
+  <p class="lead">Étudiant en 3ème année de Licence en Technologies de l’Informatique à l’ISET Sidi Bouzid. Je cherche un projet de fin d’études concret au sein d’une équipe de développement.</p>
+  <div class="cta"><a class="btn main" href="#projet">Voir mon projet</a><a class="btn" href="#contact">Me contacter</a></div>
+</section>
+
+<section id="apropos">
+  <h2>À propos</h2>
+  <p style="max-width:40rem">Spécialisé en développement web et multimédia, j’ai réalisé une application web complète avec Angular et Spring Boot pendant mon stage de 2ème année. Je suis sérieux, ponctuel et responsable, et j’aime transformer une idée en application qui fonctionne.</p>
+  <div class="stats">
+    <div class="stat"><strong data-n="3">0</strong><span>années de licence</span></div>
+    <div class="stat"><strong data-n="2">0</strong><span>stages en entreprise</span></div>
+    <div class="stat"><strong data-n="12">0</strong><span>technologies maîtrisées</span></div>
+    <div class="stat"><strong data-n="3">0</strong><span>langues parlées</span></div>
+  </div>
+</section>
+
+<section id="parcours">
+  <h2>Parcours</h2>
+  <div class="tl">
+    <div class="item open"><button aria-expanded="true"><h3>Licence en Technologies de l’Informatique</h3><small>ISET Sidi Bouzid · 2024 – 2027 · 3ème année en cours</small></button>
+      <div class="more"><div>Parcours Multimédia et Développement Web. Programmation orientée objet, bases de données, frameworks web client et serveur, sécurité des applications, administration systèmes, développement graphique 2D/3D. En 3ème année : développement mobile, architecture orientée services (SOA), test et validation, méthodes agiles, réalité augmentée et programmation 3D.</div></div></div>
+    <div class="item"><button aria-expanded="false"><h3>Stage de 2ème année – Marqenti</h3><small>2026</small></button>
+      <div class="more"><div>Conception d’un site web de gestion de bibliothèque : interface en Angular, backend en Java avec Spring Boot.</div></div></div>
+    <div class="item"><button aria-expanded="false"><h3>Stage d’initiation en réseaux – Clinisys</h3><small>Sfax · Janvier 2025</small></button>
+      <div class="more"><div>Découverte de l’infrastructure réseau d’une entreprise.</div></div></div>
+    <div class="item"><button aria-expanded="false"><h3>Club de cybersécurité</h3><small>Sidi Bouzid · 2023 – 2024</small></button>
+      <div class="more"><div>Membre du club : premiers pas en sécurité informatique.</div></div></div>
+    <div class="item"><button aria-expanded="false"><h3>Baccalauréat technique</h3><small>Lycée Monji Slim, Sakiet Ezzit · 2023</small></button>
+      <div class="more"><div>Point de départ de mon parcours en informatique.</div></div></div>
+  </div>
+</section>
+
+<section id="competences">
+  <h2>Compétences</h2>
+  <div class="chips" id="chips">
+    <button class="chip" data-f="all" aria-pressed="true">Tout</button>
+    <button class="chip" data-f="front" aria-pressed="false">Front-end</button>
+    <button class="chip" data-f="back" aria-pressed="false">Back-end</button>
+    <button class="chip" data-f="autre" aria-pressed="false">Autres</button>
+  </div>
+  <div class="skills" id="skills">
+    <div class="sk" data-c="front"><b>Angular</b><span>Front-end</span></div>
+    <div class="sk" data-c="front"><b>JavaScript</b><span>Front-end</span></div>
+    <div class="sk" data-c="front"><b>HTML</b><span>Front-end</span></div>
+    <div class="sk" data-c="front"><b>CSS</b><span>Front-end</span></div>
+    <div class="sk" data-c="back"><b>Java</b><span>Back-end</span></div>
+    <div class="sk" data-c="back"><b>Spring Boot</b><span>Back-end</span></div>
+    <div class="sk" data-c="back"><b>PHP</b><span>Back-end</span></div>
+    <div class="sk" data-c="back"><b>SQL</b><span>Bases de données</span></div>
+    <div class="sk" data-c="autre"><b>Python</b><span>Langage</span></div>
+    <div class="sk" data-c="autre"><b>C</b><span>Langage</span></div>
+    <div class="sk" data-c="autre"><b>Matlab</b><span>Langage</span></div>
+    <div class="sk" data-c="autre"><b>Git / GitHub</b><span>Outils</span></div>
+  </div>
+</section>
+
+<section id="projet">
+  <h2>Projet</h2>
+  <div class="proj"><div class="card" id="card">
+    <h3>Site web de gestion de bibliothèque</h3>
+    <p style="color:var(--mute);max-width:36rem">Application web complète réalisée pendant mon stage chez Marqenti : une interface Angular qui communique avec un backend Java Spring Boot.</p>
+    <div class="shelf" aria-hidden="true"><i style="--h:60%"></i><i style="--h:90%"></i><i style="--h:70%"></i><i style="--h:100%"></i><i style="--h:55%"></i><i style="--h:85%"></i><i style="--h:65%"></i><i style="--h:95%"></i></div>
+    <div class="tags"><span>Angular</span><span>Spring Boot</span><span>Java</span><span>SQL</span></div>
+  </div></div>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <p class="mail" id="mail">sofien.smaoui93@gmail.com</p>
+  <div class="row">
+    <button class="btn main" id="copy">Copier l’email</button>
+    <a class="btn" href="https://github.com/sofiensmaoui28-max" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn" href="tel:+21628533863">28 533 863</a>
+  </div>
+  <p class="toast" id="toast" role="status"></p>
+  <p style="color:var(--mute)">Route de Tunis km 6, Sakiet Ezzit, Sfax · Arabe, Français, Anglais</p>
+</section>
+</main>
+<footer>© 2026 Sofien Smaoui</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
